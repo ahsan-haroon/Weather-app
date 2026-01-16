@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Weather App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <button onclick="showSection('home')">Home</button>
+    <button onclick="showSection('weather')">Weather</button>
+    <button onclick="showSection('about')">About</button>
+</nav>
+
+<!-- HOME SECTION -->
+<section id="home" class="active">
+    <div class="home-container">
+        <h1>🌦️ Weather App</h1>
+        <p>Enter city name to get current weather</p>
+        <input type="text" id="cityInput" placeholder="Enter city name" onkeydown="if(event.key==='Enter'){searchWeather()}">
+        <button class="search-btn" onclick="searchWeather()">Search</button>
+        <p id="messageBox" class="message"></p>
+    </div>
+</section>
+
+<!-- WEATHER SECTION -->
+<section id="weather">
+    <div class="weather-box">
+        <h2 id="cityName">City</h2>
+        <div class="temp-condition">
+            <h1 id="temp">--°C</h1>
+            <p id="condition">Condition</p>
+        </div>
+        <div class="extra">
+            <p>💧 Humidity: <span id="humidity">--</span>%</p>
+            <p>🌬️ Wind: <span id="wind">--</span> km/h</p>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+    <div class="about">
+        <h1>About App</h1>
+        <p>
+            This Weather App is built using HTML, CSS, and JavaScript.  
+            It fetches real-time weather data using the OpenWeather API and provides an interactive, responsive experience.
+        </p>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
